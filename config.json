@@ -1,0 +1,10 @@
+{
+  "harbor_registry": null,
+  "harbor_username": null,
+  "harbor_password": null,
+  "proxy_needed": false,
+  "proxy": null,
+  "qualys_api_gateway_url": null,
+  "qualys_access_token": null,
+  "qualys_harbor_registry_uuid": null
+}
